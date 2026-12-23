@@ -30,3 +30,7 @@ See [the raw-data guide](raw/README.md) for the NPZ layouts, auxiliary measureme
 ## Citation
 
 Qingyue Zhang, Junjie Chen, Zhou You, and You Zhou. *Ultra-Precise Quantum Projective Designs in Constant Depth*. [arXiv:2609.03925](https://arxiv.org/abs/2609.03925) (2026).
+
+## License
+
+The code and datasets in this repository are available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
